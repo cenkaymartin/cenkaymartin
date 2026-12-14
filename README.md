@@ -32,7 +32,7 @@
 
 | Project | What it covers | Status |
 |---|---|:---:|
-| Active Directory home lab | Domain controller, DNS, DHCP, OUs, Group Policy, 50 users created with PowerShell | ⬜ Next |
+| Active Directory home lab | Domain controller, DNS, DHCP, OUs, Group Policy, 50 users created with PowerShell, 5 troubleshooting scenarios | ⬜ Next |
 | Hyper-V and VMware | Virtual switches, checkpoints, export and import, ESXi basics | ⬜ Next |
 | Linux and backup | Rocky Linux basics, Bash scripts, backup and restore with Veeam | ⬜ Next |
 | Small company on Azure | Virtual network, 2 VMs, security rules, backup and monitoring | ⬜ Next |
@@ -43,8 +43,10 @@
 | Certification | Status |
 |---|:---:|
 | Claude Academy (4 courses) | 🟡 In progress |
+| Career Essentials in System Administration · Microsoft and LinkedIn | ⬜ Next |
 | AZ-104 · Microsoft Azure Administrator | ⬜ Next |
 | MD-102 · Endpoint Administrator | ⬜ Next |
+| Microsoft Security Essentials Professional Certificate | ⬜ Next |
 | SC-300 · Identity and Access Administrator | ⬜ Next |
 | AB-650 · AI Services Administrator | ⬜ Next |
 | SC-500 · Cloud and AI Security Engineer | ⬜ Next |
@@ -69,4 +71,5 @@
 
 ## Other projects
 
+- **[GitHub Repo Report](https://github.com/cenkaymartin/github-repo-report)**: a PowerShell script that lists GitHub repositories with the GitHub REST API and exports a CSV report.
 - **[petsahiplen.com](https://petsahiplen.com)**: a live, free pet adoption platform. Built with AI tools under my direction; I defined the features and reviewed and tested every output.
